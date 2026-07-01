@@ -13,7 +13,7 @@ _(Yukarıdaki görsele tıklayarak dashboard'u canlı olarak inceleyebilirsiniz)
 
 Analitik sorguları desteklemek üzere Fact ve Dimension tabloları kullanılarak oluşturulan kavramsal veri modeli:
 
-![ER Diyagramı](./streaming_platform_er_diagram.drawio)
+![ER Diyagramı](./streaming_platform_er_diagram.png)
 
 ### 💻 Analitik SQL Sorguları
 
